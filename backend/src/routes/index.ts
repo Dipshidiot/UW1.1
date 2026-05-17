@@ -3,6 +3,7 @@ import type { Express } from 'express';
 import { anomalyRouter } from './modules/anomaly.routes';
 import { billsRouter } from './modules/bills.routes';
 import { buyerRouter } from './modules/buyer.routes';
+import { customerRouter } from './modules/customer.routes';
 import { engagementRouter } from './modules/engagement.routes';
 import { healthRouter } from './modules/health.routes';
 import { insightsRouter } from './modules/insights.routes';
@@ -16,6 +17,7 @@ export function registerRoutes(app: Express): void {
   app.use('/weather', weatherRouter);
   app.use('/bills', billsRouter);
   app.use('/buyer', buyerRouter);
+  app.use('/customer', customerRouter);
   app.use('/usage', usageRouter);
   app.use('/anomaly', anomalyRouter);
   app.use('/engagement', engagementRouter);
