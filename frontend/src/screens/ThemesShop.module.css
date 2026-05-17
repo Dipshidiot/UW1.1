@@ -1,0 +1,110 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.themeCard {
+  border-radius: 12px;
+  border: 3px solid transparent;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  padding: 12px;
+}
+
+.themeCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.themeCard.active {
+  border-width: 3px;
+  box-shadow: 0 0 16px rgba(255, 215, 0, 0.4);
+}
+
+.inner {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.preview {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.primaryColor,
+.accentColor {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.themeCard h4 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.description {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 12px;
+  min-height: 30px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.cost {
+  font-size: 13px;
+  font-weight: 600;
+  color: #666;
+}
+
+.switchBtn {
+  padding: 6px 12px;
+  border: 2px solid;
+  background: white;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.switchBtn:hover {
+  background-color: rgba(255, 255, 255, 0.9);
+  transform: scale(1.05);
+}
+
+.activeLabel {
+  padding: 6px 12px;
+  background: #10B981;
+  color: white;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.lockedBtn {
+  padding: 6px 12px;
+  background: #D1D5DB;
+  color: #666;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: not-allowed;
+}

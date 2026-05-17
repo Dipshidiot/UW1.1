@@ -1,0 +1,468 @@
+.avatarContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 24px 0;
+  position: relative;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.avatarShapePicker {
+  width: min(320px, 94%);
+  display: grid;
+  gap: 6px;
+}
+
+.avatarBubble {
+  width: min(320px, 94%);
+  max-width: 320px;
+  margin-bottom: 6px;
+}
+
+.bubbleTaskRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.bubbleTaskLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #1f2937;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 16px 0;
+  text-align: center;
+}
+
+.infoItem {
+  display: flex;
+  flex-direction: column;
+  padding: 12px;
+  background: linear-gradient(135deg, #FFF5E6 0%, #FFE6CC 100%);
+  border-radius: 8px;
+}
+
+.infoLabel {
+  font-size: 12px;
+  color: #666;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.infoValue {
+  font-size: 20px;
+  font-weight: 700;
+  color: #8B7355;
+}
+
+.reaction {
+  margin-top: 16px;
+  padding: 12px;
+  background: #F0F9FF;
+  border-left: 4px solid #60A5FA;
+  border-radius: 4px;
+  font-style: italic;
+  color: #333;
+}
+
+.reaction p {
+  margin: 0;
+}
+
+.shapeQuickPicker {
+  margin-top: 12px;
+  display: grid;
+  gap: 6px;
+}
+
+.shapeQuickPicker select {
+  width: 100%;
+}
+
+.weatherBubble {
+  margin-top: 14px;
+  padding: 12px;
+  border: 2px solid #ef4444;
+  border-radius: 10px;
+  background: #fef2f2;
+}
+
+.bubbleToneCore {
+  border-color: #ef4444;
+}
+
+.bubbleToneWeather {
+  border-color: #0ea5e9;
+  background: #ecfeff;
+}
+
+.bubbleToneUsage {
+  border-color: #22c55e;
+  background: #ecfdf5;
+}
+
+.bubbleToneAnomaly {
+  border-color: #7c3aed;
+  background: #f5f3ff;
+}
+
+.bubbleToneEngagement {
+  border-color: #f59e0b;
+  background: #fffbeb;
+}
+
+.bubbleToneInsights {
+  border-color: #0891b2;
+  background: #ecfeff;
+}
+
+.bubbleToneSeasonalSnow {
+  border-color: #60a5fa;
+  background: #eff6ff;
+}
+
+.bubbleToneSeasonalLeaf {
+  border-color: #65a30d;
+  background: #f7fee7;
+}
+
+.bubbleToneSeasonalSun {
+  border-color: #d97706;
+  background: #fffbeb;
+}
+
+.bubbleToneVariantRandom14 {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+.bubbleToneVariantRare30 {
+  border-color: #9333ea;
+  background: #faf5ff;
+}
+
+.weatherBubbleHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.weatherPriorityTag {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #fee2e2;
+  color: #991b1b;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2px;
+}
+
+.dismissBubbleButton {
+  border: none;
+  background: transparent;
+  color: #6b7280;
+  cursor: pointer;
+  font-size: 12px;
+  text-decoration: underline;
+}
+
+.weatherPromptText {
+  margin: 8px 0;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.streakText {
+  margin: 6px 0;
+  color: #b45309;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.weatherLogButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ef4444, #b91c1c);
+  color: #fff;
+  border: 1px solid #7f1d1d;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #7f1d1d;
+}
+
+.weatherLogButton:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #7f1d1d;
+}
+
+.weatherThanksBubble {
+  margin-top: 14px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #ecfeff;
+  border-left: 4px solid #0891b2;
+  color: #0f172a;
+}
+
+.weatherAnimations {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.weatherAnimationChip {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #ede9fe;
+  color: #5b21b6;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.weatherAnalyticsText {
+  margin: 10px 0 0;
+  color: #0f766e;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.shapeDescription {
+  margin: 0;
+  color: #334155;
+  font-weight: 600;
+}
+
+.shapeReaction {
+  margin: 8px 0 14px;
+  color: #0f172a;
+  font-style: italic;
+}
+
+.shapeGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+}
+
+.shapeCard {
+  border: 1px solid #dbeafe;
+  background: #f8fafc;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.shapeCard h4 {
+  margin: 0;
+  color: #1e3a8a;
+}
+
+.shapeCard p {
+  margin: 8px 0 0;
+  font-size: 13px;
+  color: #334155;
+}
+
+.shapeTone {
+  color: #0f766e;
+  font-weight: 600;
+}
+
+.shapeActive {
+  border-color: #16a34a;
+  box-shadow: inset 0 0 0 1px #16a34a;
+}
+
+.shapeActions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.shapeLocked {
+  margin-top: 10px;
+  border: none;
+  background: #cbd5e1;
+  color: #475569;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-weight: 700;
+}
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 100;
+}
+
+.modalCard {
+  width: 100%;
+  max-width: 460px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.2);
+  padding: 18px;
+}
+
+.modalTitle {
+  margin: 0;
+  color: #111827;
+}
+
+.modalHelp {
+  margin: 8px 0 14px;
+  color: #4b5563;
+  font-size: 14px;
+}
+
+.modalLabel {
+  display: block;
+  margin-bottom: 10px;
+  color: #111827;
+  font-weight: 600;
+}
+
+.modalSelect {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+
+.modalActions {
+  margin-top: 14px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.unlockedItems {
+  margin-top: 16px;
+  padding: 12px;
+  background: linear-gradient(135deg, #DCFCE7 0%, #CCFBF1 100%);
+  border-left: 4px solid #10B981;
+  border-radius: 4px;
+  font-weight: 600;
+  color: #166534;
+}
+
+.shopGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.shopCard {
+  padding: 16px;
+  background: linear-gradient(135deg, #FEF3C7 0%, #FCD34D 100%);
+  border-radius: 12px;
+  text-decoration: none;
+  color: inherit;
+  text-align: center;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 2px solid transparent;
+}
+
+.shopCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  border-color: #FFD700;
+}
+
+.shopIcon {
+  font-size: 2.5rem;
+  margin-bottom: 8px;
+}
+
+.shopCard h4 {
+  margin: 4px 0;
+  font-size: 16px;
+  color: #8B7355;
+}
+
+.shopCard p {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #666;
+}
+
+.actionGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.actionButton {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  border: 2px solid #E5E7EB;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.actionButton:hover {
+  border-color: #60A5FA;
+  background: #F0F9FF;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(96, 165, 250, 0.2);
+}
+
+.actionIcon {
+  font-size: 1.8rem;
+}
+
+@media (max-width: 640px) {
+  .infoGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .shopGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .actionGrid {
+    grid-template-columns: 1fr;
+  }
+}

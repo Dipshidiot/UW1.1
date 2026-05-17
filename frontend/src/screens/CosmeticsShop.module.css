@@ -1,0 +1,200 @@
+.categoryFilter {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.directiveHint {
+  margin: 0 0 14px;
+  color: #475569;
+  font-size: 12px;
+  letter-spacing: 0.01em;
+  font-weight: 600;
+}
+
+.slotHelp {
+  margin: 2px 0 12px;
+  color: #64748B;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.categoryBtn {
+  padding: 8px 16px;
+  border: 2px solid #E5E7EB;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.categoryBtn:hover {
+  border-color: #FFD700;
+  background: #FFFACD;
+}
+
+.categoryBtn.active {
+  background: #FFD700;
+  border-color: #FFD700;
+  color: #333;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.cosmeticCard {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border: 2px solid #F0F0F0;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.cosmeticCard:hover {
+  border-color: #FFD700;
+  box-shadow: 0 4px 12px rgba(255, 215, 0, 0.2);
+}
+
+.cosmeticCard h4 {
+  margin: 8px 0 4px;
+  font-size: 16px;
+  color: #333;
+}
+
+.preview {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #FFF5E6 0%, #FFE6CC 100%);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.previewIcon {
+  position: relative;
+  overflow: hidden;
+}
+
+.slotGlyph {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.previewBars,
+.previewTrail,
+.previewObjects,
+.previewAmbient {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.previewBars span {
+  display: block;
+  width: 10px;
+  height: 3px;
+  border-radius: 2px;
+  background: rgba(15, 23, 42, 0.55);
+}
+
+.previewTrail span {
+  display: block;
+  width: 8px;
+  height: 2px;
+  background: rgba(15, 23, 42, 0.6);
+  transform: skewX(-25deg);
+}
+
+.previewObjects span {
+  display: block;
+  width: 6px;
+  height: 6px;
+  border: 2px solid rgba(15, 23, 42, 0.55);
+  border-radius: 2px;
+}
+
+.previewAmbient span {
+  display: block;
+  width: 4px;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(15, 23, 42, 0.45);
+}
+
+.previewAmbient span:nth-child(2),
+.previewAmbient span:nth-child(4) {
+  opacity: 0.5;
+}
+
+.description {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-top: auto;
+  gap: 8px;
+}
+
+.cost {
+  font-size: 14px;
+  font-weight: bold;
+  color: #FFD700;
+}
+
+.button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.equip {
+  background: #60A5FA;
+  color: white;
+}
+
+.equip:hover:not(:disabled) {
+  background: #3B82F6;
+  transform: scale(1.05);
+}
+
+.equipped {
+  background: #10B981;
+  color: white;
+}
+
+.equipped:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.locked {
+  background: #D1D5DB;
+  color: #666;
+  cursor: not-allowed;
+}
+
+.locked:disabled {
+  opacity: 0.6;
+}
